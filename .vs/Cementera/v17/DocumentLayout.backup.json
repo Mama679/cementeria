@@ -1,37 +1,41 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\proyectoNET\\Cementera\\Cementera\\",
+  "WorkspaceRootPath": "D:\\dotnet\\cementera\\cementeria\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\proyectonet\\cementera\\cementera\\cementera\\controllers\\tipoaplicacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\controllers\\tipoaplicacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\proyectonet\\cementera\\cementera\\cementera\\views\\tipoaplicacion\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\tipoaplicacion\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\proyectonet\\cementera\\cementera\\cementera\\views\\tipoaplicacion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\tipoaplicacion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\views\\categoria\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\categoria\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\proyectonet\\cementera\\cementera\\cementera\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\views\\categoria\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\categoria\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|d:\\dotnet\\cementera\\cementeria\\cementera\\views\\categoria\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0D090BDA-6180-4130-829C-7F1135A73627}|Cementera\\Cementera.csproj|solutionrelative:cementera\\views\\categoria\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 0,
+      "Orientation": 1,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
+          "DockedHeight": 233,
           "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
@@ -43,59 +47,85 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Crear.cshtml",
-              "DocumentMoniker": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Views\\TipoAplicacion\\Crear.cshtml",
-              "RelativeDocumentMoniker": "Cementera\\Views\\TipoAplicacion\\Crear.cshtml",
-              "ToolTip": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Views\\TipoAplicacion\\Crear.cshtml",
-              "RelativeToolTip": "Cementera\\Views\\TipoAplicacion\\Crear.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Cementera\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Cementera\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-11T15:28:03.387Z",
+              "WhenOpened": "2026-12-06T20:28:47.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Views\\TipoAplicacion\\Index.cshtml",
-              "RelativeDocumentMoniker": "Cementera\\Views\\TipoAplicacion\\Index.cshtml",
-              "ToolTip": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Views\\TipoAplicacion\\Index.cshtml",
-              "RelativeToolTip": "Cementera\\Views\\TipoAplicacion\\Index.cshtml",
-              "ViewState": "AgIAABkAAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "Cementera\\Views\\Categoria\\Eliminar.cshtml",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Eliminar.cshtml",
+              "RelativeToolTip": "Cementera\\Views\\Categoria\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-11T15:17:34.373Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TipoAplicacionController.cs",
-              "DocumentMoniker": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Controllers\\TipoAplicacionController.cs",
-              "RelativeDocumentMoniker": "Cementera\\Controllers\\TipoAplicacionController.cs",
-              "ToolTip": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Controllers\\TipoAplicacionController.cs",
-              "RelativeToolTip": "Cementera\\Controllers\\TipoAplicacionController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T15:17:24.13Z",
+              "WhenOpened": "2026-12-06T20:09:13.648Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Program.cs",
-              "RelativeDocumentMoniker": "Cementera\\Program.cs",
-              "ToolTip": "D:\\proyectoNET\\Cementera\\Cementera\\Cementera\\Program.cs",
-              "RelativeToolTip": "Cementera\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Cementera\\Views\\Categoria\\Editar.cshtml",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Editar.cshtml",
+              "RelativeToolTip": "Cementera\\Views\\Categoria\\Editar.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T19:17:48.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cementera\\Views\\Categoria\\Index.cshtml",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Index.cshtml",
+              "RelativeToolTip": "Cementera\\Views\\Categoria\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAACiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T18:51:36.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "Cementera\\Controllers\\CategoriaController.cs",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "Cementera\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAwwFEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T22:28:31.572Z",
+              "WhenOpened": "2026-12-06T18:20:14.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Cementera\\Views\\Categoria\\Crear.cshtml",
+              "ToolTip": "D:\\dotnet\\cementera\\cementeria\\Cementera\\Views\\Categoria\\Crear.cshtml",
+              "RelativeToolTip": "Cementera\\Views\\Categoria\\Crear.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T18:33:09.729Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 985,
+          "DockedHeight": 167,
           "SelectedChildIndex": -1,
           "Children": [
             {
